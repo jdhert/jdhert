@@ -1,98 +1,36 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b0000,100:ff0000&height=180&section=header&text=Sehan%20Park&fontSize=40&fontColor=ffffff"/>
-</div>
+![Sehan Park | Backend Engineer](./assets/sehan-profile-banner.svg)
 
-<br>
+기업용 그룹웨어를 운영합니다. 느린 조회나 완료함에서 빠진 결재 문서를 만나면 코드와 로그, SQL을 따라 원인을 찾습니다. 반복되는 문의를 줄이는 도구도 만듭니다.
 
-## 👋 Introduction
-- 안녕하세요. **운영 환경의 문제를 분석하고 개선하는 백엔드 개발자 박세한입니다.**
-- 실제 서비스 운영 과정에서 발생하는 이슈를 해결하며, **안정성과 효율을 동시에 높이는 개발**을 지향합니다.
-- 모든 문제에 대해 단순 해결이 아닌, **원인을 분석하고 구조적으로 개선하는 것**을 목표로 합니다.
+[LinkedIn](https://www.linkedin.com/in/sehanpark99/) · [기술 블로그](https://jdhert.github.io/)
 
-<br>
+## 제가 만든 것
 
-<p align="center">
-  <a href="mailto:kkuladong12@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=Gmail&logoColor=white"/>
-  </a>
-  
-  <a href="https://www.linkedin.com/in/sehanpark99/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
+### [CS-ChatBot](https://github.com/jdhert/CS-ChatBot)
 
-<br>
+비슷한 문의가 올 때마다 과거 장애 이력과 매뉴얼을 다시 찾아야 했어요. 그 시간을 줄이고 싶어서 지원 이력을 검색하는 챗봇을 직접 기획하고 배포했습니다.
 
-## 💼 Experience
-- **(주)코비젼 | CS사업팀 (2024.06 ~ 현재)**
-  - 그룹웨어 플랫폼 유지보수 및 운영
-  - 사용자 환경 기반 장애 대응 및 이슈 해결
-  - 성능 저하 구간 분석 및 쿼리 최적화
-  - Deadlock 및 트랜잭션 문제 분석 및 개선
-  - 레거시 코드 구조 개선 및 리팩토링
+[![운영 문의 → 키워드와 벡터 검색 → 관련 이력과 매뉴얼](./assets/cs-chatbot-retrieval-flow.svg)](https://github.com/jdhert/CS-ChatBot)
 
-<br>
+`Fastify` · `PostgreSQL` · `pgvector`
 
-## 🚀 Project Experience
+다른 프로젝트: [SceneHive](https://github.com/jdhert/SceneHive) · [Pet-Public](https://github.com/jdhert/Pet-Public)
 
-개인 프로젝트를 통해 서비스 개발 전반을 경험하며,  
-**구조 설계와 운영 관점의 개선까지 고려한 개발**을 지향합니다.
+## 실무에서는
 
-### What I Focused On
-- 사용자 흐름을 고려한 API 설계
-- 유지보수 관점의 코드 구조 개선
-- 데이터 모델링 및 쿼리 최적화
-- Docker 기반 실행 환경 구성 및 배포
+**코비젼 · CS사업팀** | 2024.06–현재
 
-### Projects
-- **CS-ChatBot**  
-  유지보수 업무 자동화를 위한 챗봇 서비스 
-  https://github.com/jdhert/CS-ChatBot
+- 그룹웨어·전자결재·메일을 운영합니다. 결재 데이터가 누락된 사례에서는 보정 SQL을 작성하고, 실제 반영 전에 변경 건수와 연결 관계를 검증했습니다.
+- Java·Redis 보안 업데이트를 개발 환경에 적용하고, 실행 버전과 서비스 기동 상태를 점검했습니다.
 
-- **SceneHive**  
-  영화 클럽, 실시간 채팅, 리뷰 아카이브를 담은 커뮤니티 플랫폼 
-  https://github.com/jdhert/SceneHive  
+**주로 쓰는 기술** · `Java` `Spring` `MyBatis` `SQL Server` `MariaDB` `Redis` `Linux`
 
-- **Pet-Public**  
-  "펫퍼블릭" 반려동물과 함께 꾸리는 커뮤니티 
-  https://github.com/jdhert/Pet-Public  
+<details>
+<summary>경력 사례와 자격 자세히 보기</summary>
 
-<br>
+- **전자결재:** 완료 문서에 연결된 아카이브와 결재선 JSON을 대조하고, 트랜잭션에서 보정 결과를 확인한 뒤 롤백했습니다.
+- **Java:** JEUS 버전은 유지한 채 Java 8 보안 업데이트를 적용하고, 설정 경로와 실제 실행 프로세스를 대조했습니다.
+- **Redis:** 개발 환경에서 7.2.11을 7.2.17로 교체하고 systemd에서 새 버전의 기동을 확인했습니다.
+- **자격:** 정보처리기사, SQLD, 리눅스마스터 2급
 
-## 🛠 Skills
-
-### Backend
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-</p>
-
-### Frontend
-<p>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-</p>
-
-### Database
-<p>
-  <img src="https://img.shields.io/badge/MSSQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
-</p>
-
-### Infra / Cloud
-<p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Oracle%20Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-</p>
-
-<br>
-
-## 📜 Certificate
-- 정보처리기사 (2024.06.18)  
-- SQLD (2024.06.21)  
-- 리눅스마스터 2급 (2024.06.28)
+</details>
