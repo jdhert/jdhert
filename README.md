@@ -1,40 +1,98 @@
-# 박세한 | Backend Engineer
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b0000,100:ff0000&height=180&section=header&text=Sehan%20Park&fontSize=40&fontColor=ffffff"/>
+</div>
 
-**기업용 그룹웨어의 장애를 코드·로그·SQL로 추적하고, 반복되는 운영 문제를 줄입니다.**
+<br>
 
-[LinkedIn](https://www.linkedin.com/in/sehanpark99/) · [기술 블로그](https://jdhert.github.io/)
+## 👋 Introduction
+- 안녕하세요. **운영 환경의 문제를 분석하고 개선하는 백엔드 개발자 박세한입니다.**
+- 실제 서비스 운영 과정에서 발생하는 이슈를 해결하며, **안정성과 효율을 동시에 높이는 개발**을 지향합니다.
+- 모든 문제에 대해 단순 해결이 아닌, **원인을 분석하고 구조적으로 개선하는 것**을 목표로 합니다.
 
----
+<br>
 
-## 대표 프로젝트
+<p align="center">
+  <a href="mailto:kkuladong12@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=Gmail&logoColor=white"/>
+  </a>
+  
+  <a href="https://www.linkedin.com/in/sehanpark99/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
 
-### [CS-ChatBot ↗](https://github.com/jdhert/CS-ChatBot)
+<br>
 
-> **과거 장애 이력과 매뉴얼을 찾아 반복 문의에 답하는 운영 지원 챗봇**
+## 💼 Experience
+- **(주)코비젼 | CS사업팀 (2024.06 ~ 현재)**
+  - 그룹웨어 플랫폼 유지보수 및 운영
+  - 사용자 환경 기반 장애 대응 및 이슈 해결
+  - 성능 저하 구간 분석 및 쿼리 최적화
+  - Deadlock 및 트랜잭션 문제 분석 및 개선
+  - 레거시 코드 구조 개선 및 리팩토링
 
-- **문제:** 비슷한 문의가 들어올 때마다 기존 답변과 조치 이력을 다시 찾아야 했습니다.
-- **기여:** 사내 지원 이력을 검색할 수 있는 챗봇을 직접 기획하고 배포했습니다.
-- **설계:** 키워드 검색과 벡터 검색을 결합해 관련 이력과 문서를 찾도록 구성했습니다.
+<br>
 
-`Fastify` `PostgreSQL` `pgvector` `Hybrid RAG`
+## 🚀 Project Experience
 
-| 다른 프로젝트 | 설명 |
-| :--- | :--- |
-| [SceneHive](https://github.com/jdhert/SceneHive) | 영화 클럽 활동, 실시간 채팅, 리뷰를 모은 커뮤니티 |
-| [Pet-Public](https://github.com/jdhert/Pet-Public) | 반려동물 보호자가 일상과 정보를 나누는 커뮤니티 |
+개인 프로젝트를 통해 서비스 개발 전반을 경험하며,  
+**구조 설계와 운영 관점의 개선까지 고려한 개발**을 지향합니다.
 
-## 실무 경험
+### What I Focused On
+- 사용자 흐름을 고려한 API 설계
+- 유지보수 관점의 코드 구조 개선
+- 데이터 모델링 및 쿼리 최적화
+- Docker 기반 실행 환경 구성 및 배포
 
-**코비젼 · CS사업팀 | 2024.06–현재**
+### Projects
+- **CS-ChatBot**  
+  유지보수 업무 자동화를 위한 챗봇 서비스 
+  https://github.com/jdhert/CS-ChatBot
 
-기업용 그룹웨어·전자결재·메일 시스템의 유지보수와 장애 대응을 담당합니다. 애플리케이션 로그, SQL, 서비스 설정을 함께 확인해 문제 범위를 좁히고, 변경 전후에 실제로 어떤 상태가 달라졌는지 검증합니다.
+- **SceneHive**  
+  영화 클럽, 실시간 채팅, 리뷰 아카이브를 담은 커뮤니티 플랫폼 
+  https://github.com/jdhert/SceneHive  
 
-- **전자결재 데이터 정합성:** 완료 문서의 아카이브 누락 건에서 결재 프로세스·작업 항목·결재선 JSON의 연결 관계를 추적했습니다. 보정 SQL을 트랜잭션 안에서 실행해 대상 건수와 변경 결과를 대조한 뒤 롤백하여, 실제 데이터에 반영하지 않고 보정 절차를 검증했습니다.
-- **Java 런타임 보안 업데이트:** JEUS 기반 개발 환경에서 WAS 버전은 유지한 채 Java 8 보안 업데이트를 적용했습니다. 서비스 설정의 JDK 경로와 실행 프로세스를 대조해 적용 상태를 점검했습니다.
-- **Redis 보안 업데이트:** Linux 개발 환경에서 Redis 7.2.11을 7.2.17로 교체하고, systemd에서 새 버전의 프로세스가 정상 기동하는지 확인했습니다.
+- **Pet-Public**  
+  "펫퍼블릭" 반려동물과 함께 꾸리는 커뮤니티 
+  https://github.com/jdhert/Pet-Public  
 
-## 기술 및 자격
+<br>
 
-**Backend** · Java, Spring, MyBatis  
-**Data & Operations** · MariaDB, SQL Server, Redis, Linux  
-**자격** · 정보처리기사, SQLD, 리눅스마스터 2급
+## 🛠 Skills
+
+### Backend
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
+</p>
+
+### Frontend
+<p>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+</p>
+
+### Database
+<p>
+  <img src="https://img.shields.io/badge/MSSQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
+</p>
+
+### Infra / Cloud
+<p>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Oracle%20Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+</p>
+
+<br>
+
+## 📜 Certificate
+- 정보처리기사 (2024.06.18)  
+- SQLD (2024.06.21)  
+- 리눅스마스터 2급 (2024.06.28)
